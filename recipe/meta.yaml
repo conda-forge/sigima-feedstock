@@ -1,5 +1,5 @@
 {% set name = "sigima" %}
-{% set version = "1.4.1" %}
+{% set version = "1.4.2" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 2f077412c3f3681873069ddb362dff0ed85a0c90db4e82331bb239490819ad81
+  sha256: 19ef5e32aa564ea10c43012e91c00e8742e8d87eb63d4d6555e1bdea42d8cf91
 
 build:
   noarch: python
@@ -25,11 +25,11 @@ requirements:
     - numpy >=1.22,<2.6
     - scipy >=1.10.1,<1.19
     - scikit-image >=0.19.2,<0.27
+    - tifffile >=2023.12.9
     - imagecodecs >=2024.12.30
     - pandas >=1.4,<3.1
     - pywavelets >=1.2,<2.0
     - packaging >=21.3
-    - typing_extensions >=4.0
     - makefun >=1.13.1
 
 test:
